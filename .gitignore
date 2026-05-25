@@ -25,3 +25,6 @@ dist-ssr
 
 env. /
 .env
+
+sb-squema.sql
+PERSONAL-GUIDE.md
