@@ -23,8 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-env. /
 .env
 
-sb-squema.sql
+sb-schema.sql
 PERSONAL-GUIDE.md
